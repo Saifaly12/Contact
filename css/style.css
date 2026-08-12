@@ -736,8 +736,7 @@ background: linear-gradient(334deg, rgba(198, 64, 12, 1) 56%, rgba(227, 112, 41,
 #msgName,
 #msgNumber,
 #msgEmail{
-  letter-spacing: 1px;  
-  font-size: 15px;
+  font-size: 13px;
 }
 @media (max-width:576px){
   .ch-subtitle{ display:none; }
